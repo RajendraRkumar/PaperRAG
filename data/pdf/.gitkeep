@@ -1,0 +1,5 @@
+# This directory contains PDF files for the RAG system
+# Place your PDF research papers here
+
+# This .gitkeep file ensures the directory is tracked by Git
+# even when it's empty

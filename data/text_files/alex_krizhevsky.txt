@@ -1,0 +1,15 @@
+Alex Krizhevsky Biography
+
+Alex Krizhevsky is a Ukrainian-Canadian computer scientist who made significant contributions to deep learning and computer vision. He is best known for developing AlexNet, a convolutional neural network that won the ImageNet Large Scale Visual Recognition Challenge in 2012.
+
+Education:
+Alex Krizhevsky attended the University of Toronto, where he completed his undergraduate studies and later pursued his PhD under the supervision of Geoffrey Hinton. At the University of Toronto, he worked in the machine learning group and focused on deep learning research.
+
+Key Contributions:
+- AlexNet: Revolutionary CNN architecture for image classification
+- ImageNet breakthrough: Demonstrated the power of deep learning for computer vision
+- Dropout technique: Co-developed regularization method to prevent overfitting
+- CIFAR datasets: Contributed to important computer vision benchmarks
+
+Career:
+After completing his studies at the University of Toronto, Alex worked at Google and later joined OpenAI. His work has been instrumental in advancing the field of artificial intelligence and computer vision.
